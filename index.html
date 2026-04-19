@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CyberDefense 3D - Network Security Monitor</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Top Bar -->
+    <div class="topbar">
+        <h1 class="title">
+            <span class="cyber-icon">⚡</span>
+            CyberDefense 3D
+            <span class="title-glow"></span>
+        </h1>
+        <div class="status-indicator">
+            <span class="status-dot"></span>
+            LIVE MONITORING
+        </div>
+    </div>
+
+    <!-- Main Container -->
+    <div class="container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <!-- Tab Navigation -->
+            <div class="tabs">
+                <button class="tab-btn active" data-tab="dashboard">
+                    <span class="tab-icon">📊</span>
+                    Dashboard
+                </button>
+                <button class="tab-btn" data-tab="prevention">
+                    <span class="tab-icon">🛡️</span>
+                    Prevention
+                </button>
+            </div>
+
+            <!-- Dashboard Tab Content -->
+            <div class="tab-content active" id="dashboard">
+                <div class="stats-container">
+                    <div class="stat-card">
+                        <div class="stat-label">Active Threats</div>
+                        <div class="stat-value" id="active-threats">0</div>
+                        <div class="stat-trend up">↑</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-label">Network Health</div>
+                        <div class="stat-value" id="network-health">100<span class="stat-unit">%</span></div>
+                        <div class="health-bar">
+                            <div class="health-fill" id="health-fill"></div>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-label">Affected Systems</div>
+                        <div class="stat-value" id="affected-systems">0</div>
+                        <div class="stat-icon">💻</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-label">Packet Count</div>
+                        <div class="stat-value" id="packet-count">0</div>
+                        <div class="stat-sparkline">
+                            <canvas id="mini-graph" width="100" height="30"></canvas>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Controls -->
+                <div class="controls-section">
+                    <h3 class="section-title">Attack Simulations</h3>
+                    <div class="control-buttons">
+                        <button class="attack-btn ddos" data-attack="ddos">
+                            <span class="btn-icon">🌊</span>
+                            <span class="btn-label">DDoS Attack</span>
+                            <span class="btn-glow"></span>
+                        </button>
+                        <button class="attack-btn malware" data-attack="malware">
+                            <span class="btn-icon">🦠</span>
+                            <span class="btn-label">Malware</span>
+                            <span class="btn-glow"></span>
+                        </button>
+                        <button class="attack-btn phishing" data-attack="phishing">
+                            <span class="btn-icon">🎣</span>
+                            <span class="btn-label">Phishing</span>
+                            <span class="btn-glow"></span>
+                        </button>
+                        <button class="attack-btn bruteforce" data-attack="bruteforce">
+                            <span class="btn-icon">🔓</span>
+                            <span class="btn-label">Brute Force</span>
+                            <span class="btn-glow"></span>
+                        </button>
+                        <button class="attack-btn mitm" data-attack="mitm">
+                            <span class="btn-icon">👁️</span>
+                            <span class="btn-label">MITM</span>
+                            <span class="btn-glow"></span>
+                        </button>
+                        <button class="attack-btn zeroday" data-attack="zeroday">
+                            <span class="btn-icon">💀</span>
+                            <span class="btn-label">Zero-Day</span>
+                            <span class="btn-glow"></span>
+                        </button>
+                    </div>
+                    <button class="stop-btn" id="stop-all">
+                        <span class="btn-icon">⛔</span>
+                        Stop All Attacks
+                    </button>
+                </div>
+
+                <!-- Live Graph -->
+                <div class="graph-container">
+                    <h3 class="section-title">Network Congestion</h3>
+                    <canvas id="congestion-graph"></canvas>
+                </div>
+            </div>
+
+            <!-- Prevention Tab Content -->
+            <div class="tab-content" id="prevention">
+                <h3 class="section-title">Mitigation Strategies</h3>
+                <div class="prevention-cards">
+                    <div class="prevention-card">
+                        <div class="card-icon">🛡️</div>
+                        <h4>Firewall Protection</h4>
+                        <p>Deep packet inspection and rate limiting to prevent DDoS attacks</p>
+                    </div>
+                    <div class="prevention-card">
+                        <div class="card-icon">🔍</div>
+                        <h4>Intrusion Detection</h4>
+                        <p>Real-time monitoring and behavioral analysis for anomaly detection</p>
+                    </div>
+                    <div class="prevention-card">
+                        <div class="card-icon">🔐</div>
+                        <h4>Encryption</h4>
+                        <p>End-to-end encryption prevents MITM attacks and data interception</p>
+                    </div>
+                    <div class="prevention-card">
+                        <div class="card-icon">🎓</div>
+                        <h4>Security Training</h4>
+                        <p>User awareness programs to combat phishing and social engineering</p>
+                    </div>
+                    <div class="prevention-card">
+                        <div class="card-icon">⚡</div>
+                        <h4>Patch Management</h4>
+                        <p>Regular updates and vulnerability scanning to prevent zero-day exploits</p>
+                    </div>
+                    <div class="prevention-card">
+                        <div class="card-icon">🔑</div>
+                        <h4>Multi-Factor Auth</h4>
+                        <p>Additional authentication layers to prevent brute force attacks</p>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <!-- 3D Canvas Container -->
+        <main class="canvas-container">
+            <canvas id="cyber-canvas"></canvas>
+            <div class="canvas-overlay">
+                <div class="overlay-corner tl"></div>
+                <div class="overlay-corner tr"></div>
+                <div class="overlay-corner bl"></div>
+                <div class="overlay-corner br"></div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Node Info Popup -->
+    <div class="node-popup" id="node-popup">
+        <div class="popup-header">
+            <span class="popup-title">Node Information</span>
+            <button class="popup-close" id="popup-close">×</button>
+        </div>
+        <div class="popup-content">
+            <div class="popup-row">
+                <span class="popup-label">ID:</span>
+                <span class="popup-value" id="popup-id">-</span>
+            </div>
+            <div class="popup-row">
+                <span class="popup-label">Type:</span>
+                <span class="popup-value" id="popup-type">-</span>
+            </div>
+            <div class="popup-row">
+                <span class="popup-label">Status:</span>
+                <span class="popup-value" id="popup-status">-</span>
+            </div>
+            <div class="popup-row">
+                <span class="popup-label">Connections:</span>
+                <span class="popup-value" id="popup-connections">-</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Alert Overlay -->
+    <div class="alert-overlay" id="alert-overlay">
+        <div class="alert-content">
+            <div class="alert-icon">⚠️</div>
+            <div class="alert-message" id="alert-message"></div>
+        </div>
+    </div>
+
+    <!-- Three.js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+    
+    <!-- Main Application -->
+    <script type="module" src="src/app.js"></script>
+</body>
+</html>
