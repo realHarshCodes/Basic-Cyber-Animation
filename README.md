@@ -1,82 +1,118 @@
-Cyber Network Attack 3D Simulation
-Overview
+<h1 align="center">Cyber Network Attack 3D Simulation</h1>
 
-This project is a 3D visualization system that simulates different types of computer network attacks. It provides an interactive environment where users can observe how cyber threats propagate through a network and affect its performance in real time.
+<p align="center">
+An interactive 3D visualization system to simulate and understand computer network attacks in real time.
+</p>
 
-The system models a network of servers, routers, and client nodes, where animated data packets travel between nodes. When an attack is triggered, the behavior of packets and nodes changes to represent real-world attack scenarios.
+---
 
-Objective
+## Overview
 
-The objective of this project is to simplify the understanding of cybersecurity concepts using real-time 3D animation and interaction. It is designed for educational purposes and demonstrations.
+This project is a 3D simulation of computer network attacks that helps users visualize how cyber threats affect a network. It represents a network of servers, routers, and client nodes where animated data packets move between devices.
 
-Features
-Real-time 3D network visualization
-Animated packet flow between nodes
-Multiple cyber attack simulations
-Network health monitoring
-Traffic congestion visualization
-Interactive controls
-Node inspection system
-Network Model
+When attacks are triggered, the system dynamically changes packet behavior, node states, and network performance to simulate real-world cybersecurity scenarios.
 
-The simulation is based on a structured network:
+---
 
-Nodes: Devices such as servers, routers, and clients
-Edges: Connections between devices
-Packets: Data traveling across the network
-Attack Simulations
-DDoS Attack
+## Objective
 
-Simulates a large volume of traffic flooding the server, causing congestion and performance degradation.
+The objective of this project is to simplify complex cybersecurity concepts using interactive 3D visualization. It is designed for students, demonstrations, and educational purposes.
 
-Malware Attack
+---
 
+## Key Features
+
+- Real-time 3D network visualization  
+- Animated packet flow between nodes  
+- Multiple cyber attack simulations  
+- Network health monitoring system  
+- Traffic congestion visualization  
+- Interactive controls for user input  
+- Node inspection and status display  
+
+---
+
+## Network Model
+
+The simulation is based on a structured network model:
+
+- **Nodes**: Represent servers, routers, and client systems  
+- **Edges**: Represent communication links between nodes  
+- **Packets**: Represent data transmission across the network  
+
+---
+
+## Attack Simulations
+
+### DDoS Attack
+Simulates a large volume of traffic flooding the server, causing congestion and reduced performance.
+
+### Malware Attack
 Demonstrates how malicious software spreads across connected nodes and infects systems.
 
-Phishing Attack
+### Phishing Attack
+Targets client nodes and simulates deceptive interactions that compromise users.
 
-Targets client nodes and simulates deceptive communication to compromise users.
-
-Brute Force Attack
-
+### Brute Force Attack
 Represents repeated login attempts to gain unauthorized access to the server.
 
-Man-in-the-Middle (MITM)
-
+### Man-in-the-Middle (MITM)
 Shows how an attacker intercepts communication between two nodes.
 
-Zero-Day Attack
+### Zero-Day Attack
+Simulates a sudden and critical attack exploiting unknown system vulnerabilities.
 
-Simulates a sudden attack exploiting unknown vulnerabilities in the system.
+---
 
-Output Metrics
+## Output Metrics
 
-The system displays real-time information:
+The system provides real-time monitoring of:
 
-Network health percentage
-Active threats
-Affected systems
-Packet count
-Network congestion levels
-Technologies Used
-HTML
-CSS
-JavaScript
-Three.js
-Web Audio API
-How It Works
-The network is initialized with nodes and connections
-Packets move normally between nodes
-When an attack is triggered:
-Packet behavior changes
-Nodes become affected
-Network congestion increases
-Metrics update in real time
-Applications
-Cybersecurity education
-Academic projects
-Demonstrations and presentations
-Interactive learning tools
-Conclusion
+- Network health percentage  
+- Number of active threats  
+- Number of affected systems  
+- Packet transmission count  
+- Network congestion levels  
 
-This project provides a visual and interactive way to understand computer network attacks. It transforms complex concepts into an accessible format using 3D simulation and real-time interaction.
+---
+
+## Technologies Used
+
+- HTML  
+- CSS  
+- JavaScript  
+- Three.js (3D graphics library)  
+- Web Audio API  
+
+---
+
+## How It Works
+
+1. The network is initialized with nodes and connections  
+2. Packets move normally between nodes  
+3. When an attack is triggered:
+   - Packet behavior changes  
+   - Nodes become affected (infected or stressed)  
+   - Network congestion increases  
+4. System metrics update continuously in real time  
+
+---
+
+## Applications
+
+- Cybersecurity education  
+- Academic projects and demonstrations  
+- Network behavior visualization  
+- Interactive learning tools  
+
+---
+
+## Conclusion
+
+This project provides a practical and visual approach to understanding computer network attacks. By combining 3D animation with real-time interaction, it makes complex cybersecurity concepts easier to understand.
+
+---
+
+## Author
+
+Harsh Rampariya
